@@ -1,0 +1,1 @@
+Link to maquette : https://www.figma.com/file/BGeIZoBnXkkvKtf9xDtAXJ/VoteApp?node-id=1%3A158
